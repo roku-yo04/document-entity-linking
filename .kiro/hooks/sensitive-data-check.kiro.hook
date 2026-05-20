@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Check for Sensitive Data",
+  "description": "Reviews file write operations to ensure no sensitive data like API keys, passwords, or tokens are being written to files",
+  "version": "1",
+  "when": {
+    "type": "preToolUse",
+    "toolTypes": [
+      "write"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Review this write operation to ensure it doesn't contain sensitive data like API keys, passwords, tokens, private keys, or credentials. If sensitive data is detected, warn about it and suggest using environment variables or secure storage instead."
+  }
+}

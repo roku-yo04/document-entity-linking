@@ -1,0 +1,22 @@
+# Example texts for testing Entity Linking
+
+# Example 1: Technology companies
+Apple introduced the new iPhone after Tim Cook spoke in California. Microsoft CEO Satya Nadella announced Azure updates in Seattle.
+
+# Example 2: Politics
+Barack Obama was born in Hawaii and served as President in Washington. He met with Angela Merkel in Berlin to discuss climate change.
+
+# Example 3: Sports
+Lionel Messi played for Barcelona before moving to Paris Saint-Germain. Cristiano Ronaldo scored goals for Manchester United and Real Madrid.
+
+# Example 4: Science
+Albert Einstein developed the theory of relativity at Princeton University. Marie Curie won Nobel Prizes in Physics and Chemistry in Paris.
+
+# Example 5: Entertainment
+Steven Spielberg directed Jurassic Park for Universal Pictures. Tom Hanks starred in Forrest Gump, which won Academy Awards in Los Angeles.
+
+# Example 6: Business
+Elon Musk founded Tesla and SpaceX in California. Jeff Bezos started Amazon in Seattle and launched Blue Origin.
+
+# Example 7: Mixed entities
+Google was founded by Larry Page and Sergey Brin at Stanford University in California. The company is now part of Alphabet Inc. and has offices in Mountain View.
